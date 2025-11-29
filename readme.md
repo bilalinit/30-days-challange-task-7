@@ -1,5 +1,5 @@
 # Note on Speckit Plus  
-is a toolkit which originates from GitHub's open source toolkit called "Speckit". It allows developers to implement spec-driven development in a proper and more well-structured way.
+Speckit Plus is a toolkit which originates from GitHub's open source toolkit called "Speckit". It allows developers to implement spec-driven development in a proper and more well-structured way.
 
 It has built-in commands like /sp.constitution, /sp.specify, /sp.tasks, /sp.plan, and /sp.implement, and a handful of other commands that make spec-driven development easier by breaking down the project into chunks and bits of text-based context. This enables the AI companion to handle tasks much more efficiently with only the relevant context of each requirement of the project.
 
@@ -27,3 +27,4 @@ The /sp.tasks command breaks your big plan into small, manageable actions. It ta
 
 ## 5 /sp.implement 
 The /sp.implement command starts the actual building process of your project. This is the phase where you and the AI work together to execute the plan. The agent reads your tasks to see what it needs to do next and takes action in completing those tasks one by one, comparing its results to your specifications to make sure the work meets the requirements.
+
